@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "clientCode": "a",
+      "client": "ACME Ltd - ACME Ltd",
+      "project": "Administration",
+      "activity": "Administration",
+      "hours": [2, 4, 6, 8, 10]
+    },
+    {
+      "clientCode": "b",
+      "client": "Fresh Books Software Ltd -",
+      "project": "Project",
+      "activity": "Bug Fixes",
+      "hours": [1, 3, 5, 7, 9]
+    },
+    {
+      "clientCode": "c",
+      "client": "The Coca-Cola Company - Coke",
+      "project": "Project",
+      "activity": "Demonstration",
+      "hours": [0, 0, 1, 2, 0]
+    }
+  ]
+}

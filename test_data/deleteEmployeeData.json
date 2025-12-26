@@ -1,0 +1,10 @@
+{
+  "login": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "employee": {
+    "firstName": "Marcus",
+    "lastName": "Rashford"
+  }
+}
